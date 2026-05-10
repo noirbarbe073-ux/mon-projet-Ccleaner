@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-electron/
+dist-electron-polish/
+dist-electron-polish-v2/
+dist-electron-polish-v3/
+dist-electron-polish-v4/
+build/
+.claude/
+*.exe
+temp-extract/
+*.log
+npm-debug.log*
